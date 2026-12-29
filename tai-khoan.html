@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký &amp; Đăng nhập | ToyZoon - MĐ16</title>
+  <link href="style/default.css" type="text/css" rel="stylesheet">
+  <script src="scripts/taitrang.js" type="text/javascript" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+	  <div class="top-bar-track">
+    <span>MIỄN PHÍ VẬN CHUYỂN cho đơn từ 500.000₫ | Hotline: 0909 123 456 | ToyZoon</span>
+	</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="image/logo-toyzoon.png" alt="Logo ToyZoon" class="logo-img" onerror="this.style.display='none'">
+        <span class="logo-toy">TOY</span><span class="logo-zoon">ZOON</span><img src="images/1.png" height="50">
+      </a>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Tìm Gunpla, MG, RG, Action Figure, Bandai...">
+        <button type="button" id="searchBtn">Tìm kiếm</button>
+      </div>
+
+      <div class="header-actions">
+        <a href="tai-khoan.html" class="header-link" id="authHeaderLink">Đăng nhập / Đăng ký</a>
+        <button type="button" class="logout-btn" id="logoutBtn" style="display:none;">Thoát</button>
+        <a href="gio-hang.html" class="cart-btn">
+          Giỏ hàng (<span id="cartCount">0</span>)
+        </a>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html">🏠 Trang chủ</a>
+        <div class="nav-drop">
+          <a href="san-pham.html">☰ Danh mục sản phẩm</a>
+          <button type="button" class="nav-toggle" aria-label="Mở danh mục" aria-expanded="false">&#9662;</button>
+          <div class="nav-menu">
+            <div><span class="nav-menu-title">Loại sản phẩm</span><a href="san-pham.html">Tất cả sản phẩm</a><a href="san-pham.html?cat=gunpla">Gunpla Bandai</a><a href="san-pham.html?cat=third-party">Mô hình hãng thứ 3</a><a href="san-pham.html?cat=figure">Action Figure 1/12</a><a href="san-pham.html?cat=tool">Dụng cụ &amp; phụ kiện</a></div>
+            <div><span class="nav-menu-title">Dòng / Tỉ lệ</span><a href="san-pham.html?q=HG">HG 1/144</a><a href="san-pham.html?q=RG">RG 1/144</a><a href="san-pham.html?q=MG">MG 1/100</a><a href="san-pham.html?q=1%2F12">Tỉ lệ 1/12</a></div>
+            <div><span class="nav-menu-title">Mức giá</span><a href="san-pham.html?price=under500">Dưới 500.000₫</a><a href="san-pham.html?price=500to1500">500.000₫ - 1.500.000₫</a><a href="san-pham.html?price=over1500">Trên 1.500.000₫</a></div>
+            <div><span class="nav-menu-title">Hỗ trợ</span><a href="lien-he.html">Tư vấn cho người mới</a><a href="lien-he.html#faq">Câu hỏi thường gặp</a><a href="gio-hang.html">Giỏ hàng của bạn</a><a href="tai-khoan.html">Tài khoản</a></div>
+          </div>
+        </div>
+        <a href="san-pham.html?cat=gunpla">Gunpla</a>
+        <a href="san-pham.html?cat=third-party">Hãng thứ 3</a>
+        <a href="san-pham.html?cat=figure">Action Figure</a>
+        <a href="san-pham.html?cat=tool">Dụng cụ</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+        <a href="lien-he.html">Liên hệ</a>
+        <a href="tel:0909123456" class="nav-hotline">📞 0909 123 456</a>
+      </div>
+    </nav>
+  </header>
+  <div class="breadcrumb">
+    <div class="container">
+      <span>ToyZoon</span> / <span id="breadcrumbCurrent">Đăng ký &amp; Đăng nhập</span>
+    </div>
+  </div>
+
+  <main class="container main-layout">
+    <section class="content">
+      <!-- ĐĂNG KÝ & ĐĂNG NHẬP -->
+      <div id="sec-auth" class="page-sec info-panel">
+        <div class="auth-switch" role="tablist">
+          <button type="button" class="auth-tab active" id="tabLoginBtn" data-auth-tab="login">Đăng nhập</button>
+          <button type="button" class="auth-tab" id="tabRegisterBtn" data-auth-tab="register">Đăng ký</button>
+        </div>
+
+        <div class="auth-card">
+          <div id="authLoginPanel">
+            <h2>ĐĂNG NHẬP TÀI KHOẢN</h2>
+            <form id="loginForm" novalidate class="auth-form">
+              <label for="loginUsername">Tài Khoản</label>
+              <input type="text" id="loginUsername" placeholder="Nhập tài khoản của bạn">
+
+              <label for="loginPassword">Mật Khẩu</label>
+              <input type="password" id="loginPassword" placeholder="••••••••••">
+
+              <div id="loginMsg" class="thongbao" aria-live="polite"></div>
+
+              <div class="nhom-nut">
+                <button type="submit" class="btn-primary">Đăng nhập</button>
+                <button type="button" class="btn-secondary" id="goRegisterBtn">Đăng ký</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="authRegisterPanel" class="hidden">
+            <h2>ĐĂNG KÝ TÀI KHOẢN</h2>
+            <form id="registerForm" novalidate class="auth-form">
+              <label for="regUsername">Tài Khoản</label>
+              <input type="text" id="regUsername" placeholder="Nhập tài khoản của bạn">
+
+              <label for="regPhone">Điện Thoại (số)</label>
+              <input type="text" id="regPhone" placeholder="Ví dụ: 0912345678">
+
+              <label for="regEmail">Email</label>
+              <input type="text" id="regEmail" placeholder="Ví dụ: ten@gmail.com">
+
+              <label for="regBirthday">Ngày Sinh</label>
+              <input type="date" id="regBirthday">
+
+              <label for="regPassword">Mật Khẩu</label>
+              <input type="password" id="regPassword" placeholder="••••••••••">
+
+              <label for="regPassword2">Nhập Lại Mật Khẩu</label>
+              <input type="password" id="regPassword2" placeholder="••••••••••">
+
+              <div id="regMsg" class="thongbao" aria-live="polite"></div>
+
+              <div class="nhom-nut">
+                <button type="submit" class="btn-primary">Đăng ký</button>
+                <button type="button" class="btn-secondary" id="goLoginBtn">Quay lại đăng nhập</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>TOYZOON</h3>
+        <p>Cửa hàng mô hình lắp ráp Gunpla, Model Kit và Action Figure.</p>
+      </div>
+      <div>
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="tai-khoan.html">Đăng ký / Đăng nhập</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div class="footer-map">
+        <h4>Bản đồ</h4>
+        <iframe title="Bản đồ cửa hàng ToyZoon" src="https://www.google.com/maps?q=Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=13&amp;output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 ToyZoon Store - MĐ16 Thiết kế Web.</div>
+  </footer>
+</body>
+</html>

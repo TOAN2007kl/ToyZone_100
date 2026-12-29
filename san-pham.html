@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh mục sản phẩm | ToyZoon - MĐ16</title>
+  <link href="style/default.css" type="text/css" rel="stylesheet">
+  <script src="scripts/taitrang.js" type="text/javascript" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+	  <div class="top-bar-track">
+    <span>MIỄN PHÍ VẬN CHUYỂN cho đơn từ 500.000₫ | Hotline: 0909 123 456 | ToyZoon</span>
+	</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="image/logo-toyzoon.png" alt="Logo ToyZoon" class="logo-img" onerror="this.style.display='none'">
+        <span class="logo-toy">TOY</span><span class="logo-zoon">ZOON</span><img src="images/1.png" height="50">
+      </a>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Tìm Gunpla, MG, RG, Action Figure, Bandai...">
+        <button type="button" id="searchBtn">Tìm kiếm</button>
+      </div>
+
+      <div class="header-actions">
+        <a href="tai-khoan.html" class="header-link" id="authHeaderLink">Đăng nhập / Đăng ký</a>
+        <button type="button" class="logout-btn" id="logoutBtn" style="display:none;">Thoát</button>
+        <a href="gio-hang.html" class="cart-btn">
+          Giỏ hàng (<span id="cartCount">0</span>)
+        </a>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html">🏠 Trang chủ</a>
+        <div class="nav-drop">
+          <a href="san-pham.html" class="active">☰ Danh mục sản phẩm</a>
+          <button type="button" class="nav-toggle" aria-label="Mở danh mục" aria-expanded="false">&#9662;</button>
+          <div class="nav-menu">
+            <div><span class="nav-menu-title">Loại sản phẩm</span><a href="san-pham.html">Tất cả sản phẩm</a><a href="san-pham.html?cat=gunpla">Gunpla Bandai</a><a href="san-pham.html?cat=third-party">Mô hình hãng thứ 3</a><a href="san-pham.html?cat=figure">Action Figure 1/12</a><a href="san-pham.html?cat=tool">Dụng cụ &amp; phụ kiện</a></div>
+            <div><span class="nav-menu-title">Dòng / Tỉ lệ</span><a href="san-pham.html?q=HG">HG 1/144</a><a href="san-pham.html?q=RG">RG 1/144</a><a href="san-pham.html?q=MG">MG 1/100</a><a href="san-pham.html?q=1%2F12">Tỉ lệ 1/12</a></div>
+            <div><span class="nav-menu-title">Mức giá</span><a href="san-pham.html?price=under500">Dưới 500.000₫</a><a href="san-pham.html?price=500to1500">500.000₫ - 1.500.000₫</a><a href="san-pham.html?price=over1500">Trên 1.500.000₫</a></div>
+            <div><span class="nav-menu-title">Hỗ trợ</span><a href="lien-he.html">Tư vấn cho người mới</a><a href="lien-he.html#faq">Câu hỏi thường gặp</a><a href="gio-hang.html">Giỏ hàng của bạn</a><a href="tai-khoan.html">Tài khoản</a></div>
+          </div>
+        </div>
+        <a href="san-pham.html?cat=gunpla">Gunpla</a>
+        <a href="san-pham.html?cat=third-party">Hãng thứ 3</a>
+        <a href="san-pham.html?cat=figure">Action Figure</a>
+        <a href="san-pham.html?cat=tool">Dụng cụ</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+        <a href="lien-he.html">Liên hệ</a>
+        <a href="tel:0909123456" class="nav-hotline">📞 0909 123 456</a>
+      </div>
+    </nav>
+  </header>
+  <div class="breadcrumb">
+    <div class="container">
+      <span>ToyZoon</span> / <span id="breadcrumbCurrent">Danh mục sản phẩm</span>
+    </div>
+  </div>
+
+  <main class="container main-layout">
+    <aside class="sidebar" id="filterSidebar">
+      <div class="filter-box">
+        <h3>Danh mục sản phẩm</h3>
+        <ul class="filter-list">
+          <li><label><input type="radio" name="category" value="all" checked> Tất cả sản phẩm</label></li>
+          <li><label><input type="radio" name="category" value="gunpla"> Mô hình Gunpla (Bandai)</label></li>
+          <li><label><input type="radio" name="category" value="third-party"> Mô hình Hãng thứ 3</label></li>
+          <li><label><input type="radio" name="category" value="figure"> Action Figure 1/12</label></li>
+          <li><label><input type="radio" name="category" value="tool"> Dụng cụ &amp; Phụ kiện</label></li>
+        </ul>
+      </div>
+
+      <div class="filter-box">
+        <h3>Mức giá</h3>
+        <ul class="filter-list">
+          <li><label><input type="radio" name="price" value="all" checked> Tất cả mức giá</label></li>
+          <li><label><input type="radio" name="price" value="under500"> Dưới 500.000₫</label></li>
+          <li><label><input type="radio" name="price" value="500to1500"> 500.000₫ - 1.500.000₫</label></li>
+          <li><label><input type="radio" name="price" value="over1500"> Trên 1.500.000₫</label></li>
+        </ul>
+      </div>
+
+      <div class="filter-box">
+        <h3>Tỉ lệ / Grade</h3>
+        <div class="tag-group">
+          <button type="button" class="tag-btn" data-search="HG">HG</button>
+          <button type="button" class="tag-btn" data-search="RG">RG</button>
+          <button type="button" class="tag-btn" data-search="MG">MG</button>
+          <button type="button" class="tag-btn" data-search="1/12">1/12</button>
+          <button type="button" class="tag-btn" data-search="Kìm">Dụng cụ</button>
+        </div>
+      </div>
+
+      <button type="button" class="reset-btn" id="resetFilterBtn">Xóa tất cả bộ lọc</button>
+    </aside>
+
+    <section class="content">
+        <div id="sec-products">
+          <div class="toolbar">
+            <span class="result-text">Hiển thị <strong id="productCount">0</strong> sản phẩm</span>
+            <div class="sort-box">
+              <label for="sortSelect">Sắp xếp:</label>
+              <select id="sortSelect">
+                <option value="default">Mặc định</option>
+                <option value="price-asc">Giá: Thấp đến Cao</option>
+                <option value="price-desc">Giá: Cao đến Thấp</option>
+                <option value="name-asc">Tên: A - Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>TOYZOON</h3>
+        <p>Cửa hàng mô hình lắp ráp Gunpla, Model Kit và Action Figure.</p>
+      </div>
+      <div>
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="tai-khoan.html">Đăng ký / Đăng nhập</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div class="footer-map">
+        <h4>Bản đồ</h4>
+        <iframe title="Bản đồ cửa hàng ToyZoon" src="https://www.google.com/maps?q=Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=13&amp;output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 ToyZoon Store - MĐ16 Thiết kế Web.</div>
+  </footer>
+</body>
+</html>

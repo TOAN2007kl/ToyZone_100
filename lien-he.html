@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ | ToyZoon - MĐ16</title>
+  <link href="style/default.css" type="text/css" rel="stylesheet">
+  <script src="scripts/taitrang.js" type="text/javascript" defer></script>
+</head>
+<body>
+  <div class="top-bar">
+	  <div class="top-bar-track">
+    <span>MIỄN PHÍ VẬN CHUYỂN cho đơn từ 500.000₫ | Hotline: 0909 123 456 | ToyZoon</span>
+	</div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="image/logo-toyzoon.png" alt="Logo ToyZoon" class="logo-img" onerror="this.style.display='none'">
+        <span class="logo-toy">TOY</span><span class="logo-zoon">ZOON</span><img src="images/1.png" height="50">
+      </a>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Tìm Gunpla, MG, RG, Action Figure, Bandai...">
+        <button type="button" id="searchBtn">Tìm kiếm</button>
+      </div>
+
+      <div class="header-actions">
+        <a href="tai-khoan.html" class="header-link" id="authHeaderLink">Đăng nhập / Đăng ký</a>
+        <button type="button" class="logout-btn" id="logoutBtn" style="display:none;">Thoát</button>
+        <a href="gio-hang.html" class="cart-btn">
+          Giỏ hàng (<span id="cartCount">0</span>)
+        </a>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html">🏠 Trang chủ</a>
+        <div class="nav-drop">
+          <a href="san-pham.html">☰ Danh mục sản phẩm</a>
+          <button type="button" class="nav-toggle" aria-label="Mở danh mục" aria-expanded="false">&#9662;</button>
+          <div class="nav-menu">
+            <div><span class="nav-menu-title">Loại sản phẩm</span><a href="san-pham.html">Tất cả sản phẩm</a><a href="san-pham.html?cat=gunpla">Gunpla Bandai</a><a href="san-pham.html?cat=third-party">Mô hình hãng thứ 3</a><a href="san-pham.html?cat=figure">Action Figure 1/12</a><a href="san-pham.html?cat=tool">Dụng cụ &amp; phụ kiện</a></div>
+            <div><span class="nav-menu-title">Dòng / Tỉ lệ</span><a href="san-pham.html?q=HG">HG 1/144</a><a href="san-pham.html?q=RG">RG 1/144</a><a href="san-pham.html?q=MG">MG 1/100</a><a href="san-pham.html?q=1%2F12">Tỉ lệ 1/12</a></div>
+            <div><span class="nav-menu-title">Mức giá</span><a href="san-pham.html?price=under500">Dưới 500.000₫</a><a href="san-pham.html?price=500to1500">500.000₫ - 1.500.000₫</a><a href="san-pham.html?price=over1500">Trên 1.500.000₫</a></div>
+            <div><span class="nav-menu-title">Hỗ trợ</span><a href="lien-he.html">Tư vấn cho người mới</a><a href="lien-he.html#faq">Câu hỏi thường gặp</a><a href="gio-hang.html">Giỏ hàng của bạn</a><a href="tai-khoan.html">Tài khoản</a></div>
+          </div>
+        </div>
+        <a href="san-pham.html?cat=gunpla">Gunpla</a>
+        <a href="san-pham.html?cat=third-party">Hãng thứ 3</a>
+        <a href="san-pham.html?cat=figure">Action Figure</a>
+        <a href="san-pham.html?cat=tool">Dụng cụ</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+        <a href="lien-he.html" class="active">Liên hệ</a>
+        <a href="tel:0909123456" class="nav-hotline">📞 0909 123 456</a>
+      </div>
+    </nav>
+  </header>
+  <div class="breadcrumb">
+    <div class="container">
+      <span>ToyZoon</span> / <span id="breadcrumbCurrent">Liên hệ</span>
+    </div>
+  </div>
+
+  <main class="container main-layout">
+    <section class="content">
+      <div id="sec-contact" class="page-sec">
+        <div class="contact-hero"><h2>Liên hệ ToyZoon</h2><p>Cần tư vấn chọn kit hay hỏi về đơn hàng? Hãy nhắn cho chúng mình.</p></div>
+        <div class="contact-cards"><div class="contact-card"><span>📞</span><strong>Hotline</strong><a href="tel:0909123456">0909 123 456</a></div><div class="contact-card"><span>✉️</span><strong>Email</strong><a href="mailto:support@toyzoon.vn">support@toyzoon.vn</a></div><div class="contact-card"><span>📍</span><strong>Khu vực</strong>TP. Hồ Chí Minh</div><div class="contact-card"><span>🕘</span><strong>Giờ hỗ trợ</strong>8:00 - 21:00 mỗi ngày</div></div>
+        <div class="contact-cols">
+          <div class="info-panel">
+            <h3>Gửi lời nhắn</h3>
+            <form id="contactForm" novalidate class="contact-form">
+              <input type="text" id="contactName" placeholder="Họ và tên *">
+              <input type="tel" id="contactPhone" placeholder="Số điện thoại">
+              <input type="email" id="contactEmail" placeholder="Email">
+              <select id="contactTopic" aria-label="Chủ đề">
+                <option>Tư vấn sản phẩm</option><option>Đơn hàng &amp; vận chuyển</option><option>Góp ý khác</option>
+              </select>
+              <textarea id="contactMsg" rows="5" placeholder="Nội dung cần hỗ trợ... *"></textarea>
+              <button type="submit" class="checkout-btn">Gửi liên hệ</button>
+              <p id="contactStatus" class="form-msg"></p>
+            </form>
+          </div>
+          <div class="info-panel" id="faq"><h3>Câu hỏi thường gặp</h3><details><summary>Khi nào được miễn phí vận chuyển?</summary><p>Đơn hàng từ 500.000₫ được miễn phí vận chuyển.</p></details><details><summary>Làm sao để đặt hàng?</summary><p>Đăng nhập, thêm sản phẩm vào giỏ, sau đó vào Giỏ hàng để đặt.</p></details><details><summary>Người mới nên chọn mô hình nào?</summary><p>Bạn có thể bắt đầu với dòng HG 1/144: dễ lắp, giá vừa phải. Nên có thêm kìm cắt.</p></details><details><summary>Hàng có nguyên seal không?</summary><p>Sản phẩm là hàng mới nguyên seal, đóng gói chống sốc.</p></details></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>TOYZOON</h3>
+        <p>Cửa hàng mô hình lắp ráp Gunpla, Model Kit và Action Figure.</p>
+      </div>
+      <div>
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="tai-khoan.html">Đăng ký / Đăng nhập</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </div>
+      <div class="footer-map">
+        <h4>Bản đồ</h4>
+        <iframe title="Bản đồ cửa hàng ToyZoon" src="https://www.google.com/maps?q=Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&amp;hl=vi&amp;z=13&amp;output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 ToyZoon Store - MĐ16 Thiết kế Web.</div>
+  </footer>
+</body>
+</html>
